@@ -1,0 +1,6 @@
+{
+  "name": "Safe Buy Users & Identity",
+  "description": "Foundational identity, authentication, RBAC, compliance, audit, RPFME (pricing), LPMS (logistics), TRRIE (reputation scoring), and ECCRMS (complaint and resolution cases) modules for Safe Buy Platform with interactive schema explorer, ERD, and live security simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
